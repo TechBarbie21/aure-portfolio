@@ -25,6 +25,11 @@ rel="stylesheet">
         <h3>Auré</h3>
         <p>SoftButDisciplined</p>
     </div>
+    <button class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
 </div>
 
     <ul class="nav-links">
@@ -299,5 +304,14 @@ GitHub
     </p>
 
 </footer>
+<script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    
+    hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        hamburger.classList.toggle('active');
+    });
+</script>
 </body>
 </html>
